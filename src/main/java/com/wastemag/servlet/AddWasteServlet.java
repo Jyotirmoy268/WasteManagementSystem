@@ -84,9 +84,7 @@ public class AddWasteServlet extends HttpServlet {
             String fileName = UUID.randomUUID() + ".png";
 
             // Create upload folder automatically
-            File folder = new File(
-                    System.getProperty("user.home"),
-                    "wastmag-uploads");
+            File folder = new File("C:\\Wastmag\\WasteManagementSystem\\wastmag-uploads");
 
             folder.mkdirs();
 

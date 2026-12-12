@@ -44,9 +44,9 @@ public class DeleteWasteServlet extends HttpServlet {
             if (waste != null && dao.deleteWaste(id)) {
 
                 // Locate saved product image
-                File folder = new File(
-                    System.getProperty("user.home"),
-                    "wastmag-uploads");
+            	File folder = new File(
+            		    "C:/Wastmag/WasteManagementSystem/wastmag-uploads"
+            		);
 
                 File image = new File(folder, waste.getImage());
 

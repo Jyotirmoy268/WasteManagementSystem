@@ -31,8 +31,8 @@ public class ImageServlet extends HttpServlet {
         }
 
         File folder = new File(
-                System.getProperty("user.home"),
-                "wastmag-uploads");
+        	    "C:/Wastmag/WasteManagementSystem/wastmag-uploads"
+        	);
 
         File image = new File(folder, fileName);
 
