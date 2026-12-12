@@ -1,0 +1,24 @@
+# Compiled Java files
+*.class
+
+# Build directories
+build/
+target/
+bin/
+
+# Logs
+*.log
+
+# Eclipse workspace metadata
+.metadata/
+
+# Local environment configuration
+.env
+db.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Uploaded product images
+wastmag-uploads/

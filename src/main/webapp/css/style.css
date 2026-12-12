@@ -1,0 +1,270 @@
+/* Apply common styling to all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f4;
+    color: #333;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #216b36;
+    color: white;
+    padding: 20px 5%;
+
+    /* Flexbox aligns elements horizontally */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.navbar a:hover {
+    color: #c8e6c9;
+}
+
+/* Main welcome section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #e8f5e9;
+}
+
+.hero h1 {
+    color: #216b36;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Reusable button */
+.btn {
+    display: inline-block;
+    background-color: #216b36;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #174d27;
+}
+
+/* Features section */
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 40px 20px;
+}
+
+/* Individual feature card */
+.feature-card {
+    background-color: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 8px #dddddd;
+}
+
+.feature-card h2 {
+    color: #216b36;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #216b36;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Reusable form container */
+.form-container {
+    background-color: white;
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #dddddd;
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #216b36;
+    margin-bottom: 25px;
+}
+
+/* Form labels */
+.form-container label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Input fields */
+.form-container input,
+.form-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.form-container button {
+    width: 100%;
+}
+
+.form-container p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Success and error messages */
+.success {
+    color: green;
+    background-color: #e8f5e9;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.error {
+    color: red;
+    background-color: #ffebee;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+/* Product table container */
+.table-wrapper {
+    width: 95%;
+    margin: 40px auto;
+    overflow-x: auto;
+}
+
+.table-wrapper h2 {
+    text-align: center;
+    color: #216b36;
+    margin-bottom: 25px;
+}
+
+/* Product table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #216b36;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f8e9;
+}
+
+/* Product picture */
+.product-image {
+    width: 100px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Delete button */
+.delete-btn {
+    background-color: #dc3545;
+}
+
+.delete-btn:hover {
+    background-color: #a71d2a;
+}
+
+/* Product catalogue */
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 20px;
+}
+
+.product-card {
+    width: 280px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #dddddd;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product-card h2 {
+    color: #216b36;
+    margin: 15px 0;
+}
+
+.product-card p {
+    margin-bottom: 10px;
+}
+
+.product-card .btn {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.out-of-stock {
+    color: red;
+    font-weight: bold;
+}
+
+.total-price {
+    background-color: #e8f5e9;
+    padding: 15px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #216b36;
+}
